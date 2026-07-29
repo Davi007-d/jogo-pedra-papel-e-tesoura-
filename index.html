@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra, Papel e Tesoura</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script .js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Pedra, Papel e Tesoura</h1>
+        
+        <div class="scoreboard">
+            <div class="score">
+                <h3>Você</h3>
+                <p id="player-score">0</p>
+            </div>
+            <div class="score">
+                <h3>Computador</h3>
+                <p id="computer-score">0</p>
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice-btn" data-choice="pedra">
+                ✊ Pedra
+            </button>
+            <button class="choice-btn" data-choice="papel">
+                ✋ Papel
+            </button>
+            <button class="choice-btn" data-choice="tesoura">
+                ✌️ Tesoura
+            </button>
+        </div>
+
+        <div class="result-area">
+            <div class="selection">
+                <div class="player-selection">
+                    <h4>Sua escolha:</h4>
+                    <p id="player-choice">-</p>
+                </div>
+                <div class="computer-selection">
+                    <h4>Computador:</h4>
+                    <p id="computer-choice">-</p>
+                </div>
+            </div>
+            <div class="message">
+                <p id="result-message">Faça sua jogada!</p>
+            </div>
+        </div>
+
+        <button id="reset-btn" class="reset-btn">Reiniciar Jogo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
